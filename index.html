@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify Playlist Embed</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #121212;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .spotify-player {
+      width: 80%;
+      max-width: 600px;
+    }
+    .spotify-player iframe {
+  width: 100%;
+  max-width: 100%;
+  height: 352px;
+}
+  </style>
+</head>
+<body>
+  <div class="spotify-player">
+    <iframe 
+      data-testid="embed-iframe" 
+      style="border-radius:12px" 
+      src="https://open.spotify.com/embed/playlist/6C0Y0UMtzRrgtR4F9HKFkm?utm_source=generator&theme=0" 
+      width="100%" 
+      height="352" 
+      frameborder="0" 
+      allowfullscreen 
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+      loading="lazy">
+    </iframe>
+  </div>
+</body>
+</html>
